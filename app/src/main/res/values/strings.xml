@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Прогноз погоды</string>
+    <string name="city_label">Город</string>
+    <string name="today">Сегодня</string>
+    <string name="forecast_title">На неделю</string>
+    <string name="refresh">Обновить</string>
+    <string name="humidity">Влажность %1$d%%</string>
+    <string name="wind">Ветер %1$d м/с</string>
+    <string name="demo_note">Демо-данные (подключите API в курсовой)</string>
+</resources>
